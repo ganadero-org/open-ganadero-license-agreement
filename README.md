@@ -1,22 +1,22 @@
-# GANADERO.ORG PILOT PROGRAM PARTICIPATION AND LICENSE AGREEMENT
+# GANADERO.ORG RESEARCH PROGRAM PARTICIPATION AND LICENSE AGREEMENT
 
-**Version 2.0 — November 23, 2026**
+**Version 2.1 — November 29, 2026**
 
 **Free Research, Development and Testing Program**
 
 ## IDENTIFICATION OF THE PARTIES
 
-On the one hand, **GANADERO.ORG**, a technology project developed by **Gredos AI Labs**, whose legally responsible entity is **DESERET LTD**, a Private Limited Company incorporated and registered in England and Wales, United Kingdom, under company registration number **17568247**, hereinafter referred to as "OPEN GANADERO".
+On the one hand, **GANADERO.ORG**, a technology research project developed by **Gredos AI Labs**, whose legally responsible entity is **DESERET LTD**, a Private Limited Company incorporated and registered in England and Wales, United Kingdom, under company registration number **17568247**, hereinafter referred to as "**GANADERO.ORG**".
 
-On the other hand, the individual or legal entity registering on the Ganadero.org platform, directly or through a duly authorized representative, hereinafter referred to as "THE PARTICIPANT".
+On the other hand, the individual or legal entity registering on the Ganadero.org platform, directly or through a duly authorized representative, hereinafter referred to as "**THE PARTICIPANT**".
 
 Both parties agree to the following terms and conditions:
 
 ### 1. Purpose and Experimental Nature
 
-GANADERO is a technology research and development project aimed at supporting Spanish livestock farmers through the creation of mobile applications, a web portal, and an artificial intelligence agent to facilitate livestock farm management.
+**GANADERO.ORG** is a technology research and development project aimed at supporting Livestock farmers through the creation of mobile applications, a web portal, and an artificial intelligence agent to facilitate livestock farm management.
 
-THE PARTICIPANT acknowledges that GANADERO is currently in an experimental development and testing phase (beta) and does not constitute a finished commercial product.
+THE **PARTICIPANT** acknowledges that **GANADERO.ORG** is currently in an experimental development and testing phase (beta) and does not constitute a finished commercial product.
 
 Participation is intended to evaluate functionalities, identify issues, collect suggestions, and contribute to the project's development toward a future commercial product.
 
@@ -24,29 +24,29 @@ Participation is intended to evaluate functionalities, identify issues, collect 
 
 Participation in the pilot program is completely free of charge.
 
-GANADERO will bear its own product development, maintenance, and technological improvement costs without passing them on to THE PARTICIPANT during the free testing period.
+**GANADERO.ORG** will bear its own product development, maintenance, and technological improvement costs without passing them on to **THE PARTICIPANT** during the free testing period.
 
 No payment, registration fee, license fee, or subscription will be required to participate in the testing program.
 
-Any costs related to Internet connectivity, devices, or other resources voluntarily used by THE PARTICIPANT shall be borne by THE PARTICIPANT.
+Any costs related to Internet connectivity, devices, or other resources voluntarily used by **THE PARTICIPANT** shall be borne by **THE PARTICIPANT**.
 
 ### 3. Duration of the Testing Period
 
 The initial testing period shall be **7 calendar days**, starting from the activation of access.
 
-GANADERO may extend this period free of charge for as long as it considers necessary.
+**GANADERO.ORG** may extend this period free of charge for as long as it considers necessary.
 
-GANADERO reserves the right to modify, suspend, or terminate the pilot program, as well as to withdraw access from any participant for technical, operational, security, or product development reasons.
+**GANADERO.ORG** reserves the right to modify, suspend, or terminate the pilot program, as well as to withdraw access from any participant for technical, operational, security, or product development reasons.
 
-THE PARTICIPANT may leave the program at any time without penalty.
+**THE PARTICIPANT** may leave the program at any time without penalty.
 
 Termination of access shall not, in itself, create any entitlement to compensation for the loss of access to experimental functionalities, without prejudice to any legally non-waivable rights.
 
 ### 4. Product Status and Acceptance of Risks
 
-THE PARTICIPANT expressly acknowledges and accepts that:
+**THE PARTICIPANT** expressly acknowledges and accepts that:
 
-- GANADERO is an experimental product that may contain errors and incomplete functionalities.
+- **GANADERO.ORG** is an experimental product that may contain errors and incomplete functionalities.
 - Continuous availability of the platform is not guaranteed.
 - Interruptions, technical failures, or periods of unavailability may occur.
 - Features may be modified, added, or removed during the program.
@@ -54,11 +54,11 @@ THE PARTICIPANT expressly acknowledges and accepts that:
 - Responses generated by the artificial intelligence agent may be incorrect, incomplete, or outdated.
 - Continuation of the program and future commercialization of the product are not guaranteed.
 
-THE PARTICIPANT agrees to use the platform as an experimental and supplementary tool without relying exclusively on it for the management of their livestock operation.
+**THE PARTICIPANT** agrees to use the platform as an experimental and supplementary tool without relying exclusively on it for the management of their livestock operation.
 
 ### 5. Collaboration and Feedback
 
-THE PARTICIPANT agrees to collaborate in good faith with the GANADERO team, within their capabilities and availability, by providing:
+**THE PARTICIPANT** agrees to collaborate in good faith with the **GANADERO.ORG** team, within their capabilities and availability, by providing:
 
 - Opinions and evaluations regarding product functionality.
 - Identification and reporting of errors or technical issues.
@@ -68,23 +68,23 @@ THE PARTICIPANT agrees to collaborate in good faith with the GANADERO team, with
 
 Such collaboration shall be voluntary, unpaid, and shall not imply any obligation to achieve specific results.
 
-GANADERO will work together with selected participants to understand their needs and progressively improve the product, without being obligated to implement every suggestion received.
+**GANADERO.ORG** will work together with selected participants to understand their needs and progressively improve the product, without being obligated to implement every suggestion received.
 
 ### 6. Responsibility for Livestock Management
 
-THE PARTICIPANT retains responsibility for decisions concerning their livestock operation, including animal health, veterinary care, reproduction, financial matters, administrative procedures, and animal welfare.
+**THE PARTICIPANT** retains responsibility for decisions concerning their livestock operation, including animal health, veterinary care, reproduction, financial matters, administrative procedures, and animal welfare.
 
-GANADERO does not replace professional veterinary advice or legally required official records, notifications, or procedures.
+**GANADERO.ORG** does not replace professional veterinary advice or legally required official records, notifications, or procedures.
 
-THE PARTICIPANT must verify information before using it to make decisions and maintain independent systems for preserving essential records.
+**THE PARTICIPANT** must verify information before using it to make decisions and maintain independent systems for preserving essential records.
 
 Recommendations generated through artificial intelligence must be reviewed by a competent person before implementation.
 
 ### 7. Limitation of Warranties and Liability
 
-To the maximum extent permitted by applicable law, GANADERO provides the experimental platform in its current condition, without contractual commitments regarding continuous availability, absolute accuracy, fitness for a particular purpose, or complete absence of errors.
+To the maximum extent permitted by applicable law, **GANADERO.ORG** provides the experimental platform in its current condition, without contractual commitments regarding continuous availability, absolute accuracy, fitness for a particular purpose, or complete absence of errors.
 
-GANADERO shall not assume contractual liability for consequences inherent to experimental use that have been expressly disclosed to and accepted by THE PARTICIPANT, provided that such consequences do not arise from legally attributable breaches by GANADERO.
+**GANADERO.ORG** shall not assume contractual liability for consequences inherent to experimental use that have been expressly disclosed to and accepted by THE PARTICIPANT, provided that such consequences do not arise from legally attributable breaches by **GANADERO.ORG**.
 
 In particular, within legally permitted limits, liability for lost profits, lost business opportunities, and indirect damages arising exclusively from the ordinary limitations of the pilot program is excluded.
 
@@ -92,19 +92,19 @@ In particular, within legally permitted limits, liability for lost profits, lost
 
 ### 8. Data Retention and Backups
 
-THE PARTICIPANT acknowledges that the platform does not constitute a contracted permanent archiving service or an official livestock information repository.
+**THE PARTICIPANT** acknowledges that the platform does not constitute a contracted permanent archiving service or an official livestock information repository.
 
-THE PARTICIPANT agrees to maintain independent copies of data necessary for the operation of their livestock business.
+**THE PARTICIPANT** agrees to maintain independent copies of data necessary for the operation of their livestock business.
 
-GANADERO may perform maintenance, migration, modification, or deletion of test data in accordance with communicated conditions and applicable legal obligations.
+**GANADERO.ORG** may perform maintenance, migration, modification, or deletion of test data in accordance with communicated conditions and applicable legal obligations.
 
-The absence of commercial data retention guarantees does not exempt GANADERO from implementing legally required security measures or complying with its data protection obligations.
+The absence of commercial data retention guarantees does not exempt **GANADERO.ORG** from implementing legally required security measures or complying with its data protection obligations.
 
 ### 9. Artificial Intelligence and Human Oversight
 
-THE PARTICIPANT acknowledges that artificial intelligence systems may generate inaccurate information and that their outputs require human oversight.
+**THE PARTICIPANT** acknowledges that artificial intelligence systems may generate inaccurate information and that their outputs require human oversight.
 
-Through its AI agent, GANADERO does not provide veterinary services, clinical diagnoses, or professional legal or administrative advice.
+Through its AI agent, **GANADERO.ORG** does not provide veterinary services, clinical diagnoses, or professional legal or administrative advice.
 
 During the pilot program, the AI agent shall not autonomously execute decisions or actions that could directly affect animal health, feeding, reproduction, veterinary treatment, welfare, or safety.
 
@@ -115,20 +115,20 @@ The AI agent shall also not be permitted to automatically submit or execute offi
 THE PARTICIPANT agrees to:
 
 - Use the system in good faith and in compliance with applicable laws.
-- Reasonably collaborate with the GANADERO team by providing opinions, suggestions, and error reports.
+- Reasonably collaborate with the **GANADERO.ORG** team by providing opinions, suggestions, and error reports.
 - Refrain from entering third-party personal data or confidential information without an appropriate legal basis.
 - Protect their access credentials.
 - Refrain from attempting to access information belonging to other livestock operations.
 - Refrain from using the system as a substitute for official records.
-- Inform GANADERO upon discovering vulnerabilities or security issues.
+- Inform **GANADERO.ORG** upon discovering vulnerabilities or security issues.
 
 ### 11. Intellectual Property and No Equity Participation
 
-All rights to the software, algorithms, technological architecture, and developments of GANADERO shall remain with their respective rights holders.
+All rights to the software, algorithms, technological architecture, and developments of **GANADERO.ORG** shall remain with their respective rights holders.
 
-Participation in the pilot program does not grant THE PARTICIPANT shares, equity interests, profit-sharing rights, software ownership, or financial compensation.
+Participation in the pilot program does not grant **THE PARTICIPANT** shares, equity interests, profit-sharing rights, software ownership, or financial compensation.
 
-THE PARTICIPANT authorizes GANADERO to use, free of charge, ideas, suggestions, and proposals voluntarily communicated for the development, improvement, and future commercialization of the platform, to the extent THE PARTICIPANT has the right to grant such authorization.
+THE PARTICIPANT authorizes **GANADERO.ORG** to use, free of charge, ideas, suggestions, and proposals voluntarily communicated for the development, improvement, and future commercialization of the platform, to the extent **THE PARTICIPANT** has the right to grant such authorization.
 
 This authorization does not imply the transfer of rights over the livestock operation's own data or confidential information.
 
@@ -136,11 +136,11 @@ This authorization does not imply the transfer of rights over the livestock oper
 
 Both parties shall comply with applicable personal data protection legislation, including the General Data Protection Regulation (GDPR) and Spanish Organic Law 3/2018.
 
-GANADERO shall identify the data controller and provide the relevant privacy information before collecting personal data.
+**GANADERO.ORG** shall identify the data controller and provide the relevant privacy information before collecting personal data.
 
-Where GANADERO processes personal data on behalf of THE PARTICIPANT, the parties shall enter into an appropriate data processing agreement when required.
+Where **GANADERO.ORG** processes personal data on behalf of **THE PARTICIPANT**, the parties shall enter into an appropriate data processing agreement when required.
 
-GANADERO shall implement technical and organizational measures appropriate to the risks involved and manage security incidents in accordance with its legal obligations.
+**GANADERO.ORG** shall implement technical and organizational measures appropriate to the risks involved and manage security incidents in accordance with its legal obligations.
 
 Nothing in this Agreement shall limit the rights of data subjects or the responsibilities established under data protection legislation.
 
@@ -150,15 +150,15 @@ Nothing in this Agreement shall limit the rights of data subjects or the respons
 
 During the pilot program, the use of fictitious, synthetic, or properly anonymized data shall be prioritized whenever technically feasible and compatible with testing objectives.
 
-Where the use of actual livestock operation data is necessary, THE PARTICIPANT shall endeavor to limit the information entered to what is strictly necessary for testing.
+Where the use of actual livestock operation data is necessary, **THE PARTICIPANT** shall endeavor to limit the information entered to what is strictly necessary for testing.
 
 The use of real personal data shall be subject to applicable privacy, security, and data protection requirements.
 
 **13.2. Electronic Acceptance Records**
 
-Before accessing the pilot program, THE PARTICIPANT must expressly accept the terms of this Agreement during registration.
+Before accessing the pilot program, **THE PARTICIPANT** must expressly accept the terms of this Agreement during registration.
 
-GANADERO may retain evidence of such acceptance, in accordance with data protection legislation, including:
+**GANADERO.ORG** may retain evidence of such acceptance, in accordance with data protection legislation, including:
 
 - Participant identification.
 - Date and time of acceptance.
@@ -168,7 +168,7 @@ GANADERO may retain evidence of such acceptance, in accordance with data protect
 
 **13.3. Incidents and Preventive Suspension**
 
-GANADERO may temporarily suspend features, access, or experimental processes when risks to security, data integrity, animal welfare, or regulatory compliance are identified.
+**GANADERO.ORG** may temporarily suspend features, access, or experimental processes when risks to security, data integrity, animal welfare, or regulatory compliance are identified.
 
 Both parties shall reasonably cooperate in reporting and analyzing identified incidents, without prejudice to applicable legal notification obligations.
 
@@ -176,13 +176,13 @@ Both parties shall reasonably cooperate in reporting and analyzing identified in
 
 Both parties shall maintain the confidentiality of non-public information obtained during testing, except where disclosure is authorized, legally required, or the information has lawfully entered the public domain.
 
-GANADERO may use aggregated or properly anonymized program results for research, development, and technological improvement purposes.
+**GANADERO.ORG** may use aggregated or properly anonymized program results for research, development, and technological improvement purposes.
 
 ### 15. Future Commercialization
 
-THE PARTICIPANT acknowledges that GANADERO is currently a research and development project with no paid commercial service available.
+**THE PARTICIPANT** acknowledges that **GANADERO.ORG** is currently a research and development project with no paid commercial service available.
 
-In the future, GANADERO may offer its services through monthly or annual subscriptions.
+In the future, **GANADERO.ORG** may offer its services through monthly or annual subscriptions.
 
 Free participation in the pilot program does not create any entitlement to permanent free access, discounts, or preferential commercial conditions.
 
@@ -190,13 +190,13 @@ Free participation in the pilot program does not create any entitlement to perma
 
 ### 16. Claims and Liability for Misuse
 
-THE PARTICIPANT shall be liable, in accordance with applicable law, for damages caused to GANADERO or third parties through unlawful, fraudulent use or use contrary to the obligations assumed under this Agreement, provided that such damages are legally attributable to THE PARTICIPANT.
+**THE PARTICIPANT** shall be liable, in accordance with applicable law, for damages caused to **GANADERO.ORG** or third parties through unlawful, fraudulent use or use contrary to the obligations assumed under this Agreement, provided that such damages are legally attributable to **THE PARTICIPANT**.
 
 Each party shall be responsible for its own actions and breaches in accordance with the law.
 
 ### 17. Governing Law and Severability
 
-This Agreement shall be governed by Spanish law, without prejudice to any applicable mandatory legal provisions.
+This Agreement shall be governed by United Kingdom law, without prejudice to any applicable mandatory legal provisions.
 
 Any dispute shall be submitted to the courts and tribunals having jurisdiction under applicable law.
 
@@ -208,7 +208,7 @@ If any provision is declared invalid or unenforceable, the remaining provisions 
 
 This Agreement shall be concluded electronically during the registration process on Ganadero.org, without requiring a handwritten signature.
 
-Before completing registration, THE PARTICIPANT shall have access to the full text of this Agreement and must expressly indicate acceptance by selecting the corresponding confirmation checkbox.
+Before completing registration, **THE PARTICIPANT** shall have access to the full text of this Agreement and must expressly indicate acceptance by selecting the corresponding confirmation checkbox.
 
 **Account creation, following such acceptance, shall formalize THE PARTICIPANT's agreement to these terms.**
 
@@ -220,27 +220,27 @@ Continued use of the platform shall not replace express acceptance where such ac
 
 **18.3. Validity and Electronic Evidence**
 
-GANADERO may retain electronic evidence of acceptance, including user identifier, date and time, Agreement version, and relevant technical records, in compliance with data protection legislation.
+**GANADERO.ORG** may retain electronic evidence of acceptance, including user identifier, date and time, Agreement version, and relevant technical records, in compliance with data protection legislation.
 
 Electronic acceptance shall have the legal effects provided under applicable law.
 
 **18.4. Subsequent Amendments**
 
-GANADERO may update the terms of the pilot program.
+**GANADERO.ORG** may update the terms of the pilot program.
 
-Material changes shall be communicated to THE PARTICIPANT and, where legally required, shall require renewed express acceptance before continued use of the platform.
+Material changes shall be communicated to **THE PARTICIPANT** and, where legally required, shall require renewed express acceptance before continued use of the platform.
 
 **18.5. Final Declaration**
 
-By electronically accepting this Agreement, THE PARTICIPANT confirms having had access to its terms and understanding the experimental and free nature of the service, its technical risks, the legally permissible limitations of liability, and their obligations as a user.
+By electronically accepting this Agreement, **THE PARTICIPANT** confirms having had access to its terms and understanding the experimental and free nature of the service, its technical risks, the legally permissible limitations of liability, and their obligations as a user.
 
-**Effective Date:** Date of electronic acceptance recorded by GANADERO.
+**Effective Date:** Date of electronic acceptance recorded by **GANADERO.ORG**.
 
 ---
 
 **GANADERO.ORG**
 
-Technology project developed by Gredos AI Labs
+Technology project developed by Ganadero.Org | Gredos AI Labs
 
 Legal Entity: **DESERET LTD**
 
