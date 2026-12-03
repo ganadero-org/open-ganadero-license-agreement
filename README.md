@@ -1,6 +1,6 @@
 # GANADERO.ORG RESEARCH PROGRAM PARTICIPATION AND LICENSE AGREEMENT
 
-**Version 2.2 — December 03, 2026**
+**Version 2.1 — December 03, 2026**
 
 **Free Research, Development and Testing Program**
 
