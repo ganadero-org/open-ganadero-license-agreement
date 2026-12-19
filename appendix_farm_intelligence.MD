@@ -62,7 +62,7 @@ Farm Intelligence is a product of Ganadero.org, operated by Deseret Ltd.
 **UK Company Number:** 17568247  
 **Product:** Farm Intelligence  
 **Website:** https://ganadero.org  
-**Platform:** https://app.ganadero.org/fi
+**Platform:** https://fi.ganadero.org/
 
 ### 10. Final Provisions
 
